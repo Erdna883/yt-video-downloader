@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open YouTube Converter</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <h1>Open YouTube Converter</h1>
+      <p class="subtitle">Ad-free, open-source MP3 and MP4 downloads. No tracking.</p>
+    </section>
+
+    <section class="card">
+      <form id="download-form">
+        <label for="url">YouTube URL</label>
+        <input id="url" name="url" type="url" placeholder="https://www.youtube.com/watch?v=..." required />
+
+        <div class="row">
+          <div class="field">
+            <label for="format">Format</label>
+            <select id="format" name="format">
+              <option value="mp4" selected>MP4 (video)</option>
+              <option value="mp3">MP3 (audio)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="quality">Quality</label>
+            <select id="quality" name="quality"></select>
+          </div>
+        </div>
+
+        <button id="submit" type="submit">Get download</button>
+      </form>
+
+      <div id="info" class="info hidden">
+        <img id="thumb" alt="Video thumbnail" />
+        <div>
+          <h2 id="title">Title</h2>
+          <p id="duration">Duration</p>
+        </div>
+      </div>
+
+      <div id="progress" class="progress hidden">
+        <div class="progress-label">
+          <span id="status">Status</span>
+          <span id="percent">0%</span>
+        </div>
+        <div class="bar">
+          <div class="bar-fill" id="bar-fill"></div>
+        </div>
+      </div>
+
+      <div id="result" class="result hidden">
+        <a id="download-link" href="#" class="download">Download</a>
+      </div>
+
+      <p id="error" class="error hidden"></p>
+    </section>
+
+    <section class="notice">
+      <p>
+        Use responsibly and respect creators. This tool is for personal use only and
+        must comply with YouTube's Terms of Service.
+      </p>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
