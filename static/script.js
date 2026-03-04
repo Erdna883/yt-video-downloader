@@ -21,6 +21,8 @@ const errorEl = document.getElementById("error");
 
 const QUALITY_OPTIONS = {
   mp4: [
+    { value: "2160", label: "4K (2160p)" },
+    { value: "1080", label: "1080p" },
     { value: "720", label: "720p" },
     { value: "480", label: "480p" },
     { value: "360", label: "360p" },

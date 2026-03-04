@@ -23,7 +23,7 @@ JOBS_LOCK = threading.Lock()
 
 SUPPORTED_FORMATS = {"mp4", "mp3"}
 SUPPORTED_QUALITY = {
-    "mp4": {"720", "480", "360"},
+    "mp4": {"2160", "1080", "720", "480", "360"},
     "mp3": {"128", "320"},
 }
 ANSI_ESCAPE_RE = re.compile(r"\x1B\[[0-?]*[ -/]*[@-~]")

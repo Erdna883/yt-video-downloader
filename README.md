@@ -3,7 +3,7 @@
 An ad-free, open-source YouTube to MP3/MP4 converter built with Flask, yt-dlp, and FFmpeg.
 
 ## Features
-- MP4 downloads in 720p, 480p, or 360p
+- MP4 downloads in 4K (2160p), 1080p, 720p, 480p, or 360p
 - MP3 audio extraction in 128 kbps or 320 kbps
 - Shows title, duration, and thumbnail before download
 - Live progress updates
